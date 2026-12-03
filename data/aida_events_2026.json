@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "updatedAt": "2026-12-02T18:00:13Z",
+  "updatedAt": "2026-12-03T22:01:02Z",
   "source": "aida_playwright_scrape",
   "events": [
     {
@@ -4140,6 +4140,17 @@
       "cat": "pool"
     },
     {
+      "title": "SOMOS APNEA FEST",
+      "type": "Pool Competition",
+      "venue": "Piscina Olímpica Tcnel. Eliezer Otaiza (Sedefanb)",
+      "cityCountry": "Caracas, Venezuela",
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-06",
+      "link": "https://www.aidainternational.org/Events/EventDetails-5376",
+      "month": 12,
+      "cat": "pool"
+    },
+    {
       "title": "4th AIDA CND CUP",
       "type": "Depth Competition",
       "venue": "Never Die-Ve",
@@ -4160,17 +4171,6 @@
       "link": "https://www.aidainternational.org/Events/EventDetails-5327",
       "month": 12,
       "cat": "sea"
-    },
-    {
-      "title": "SOMOS APNEA FEST",
-      "type": "Pool Competition",
-      "venue": "Piscina Olímpica Tcnel. Eliezer Otaiza (Sedefanb)",
-      "cityCountry": "Caracas, Venezuela",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-06",
-      "link": "https://www.aidainternational.org/Events/EventDetails-5376",
-      "month": 12,
-      "cat": "pool"
     },
     {
       "title": "Aida Tropical Blue Vol. 2",
