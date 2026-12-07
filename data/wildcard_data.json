@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "year": 2026,
  "source": "ranking_top10",
  "japan": {
@@ -536,10 +536,10 @@
     "rank": 4,
     "name": "Ming (William Joy) Jin",
     "nationality": "China",
-    "result": "264 m",
-    "points": 132.0,
-    "date": "2026-05-02",
-    "event": "AIDA MFPG Penang Mini Competition (May 2026 Edition)"
+    "result": "272 m",
+    "points": 136.0,
+    "date": "2026-12-06",
+    "event": "WORLD APNEA Panglao Pool Championship - Season 7: Prelude"
    },
    {
     "rank": 5,
@@ -727,6 +727,15 @@
    },
    {
     "rank": 2,
+    "name": "Ming (William Joy) Jin",
+    "nationality": "China",
+    "result": "212 m",
+    "points": 106.0,
+    "date": "2026-12-05",
+    "event": "WORLD APNEA Panglao Pool Championship - Season 7: Prelude"
+   },
+   {
+    "rank": 3,
     "name": "Guillaume Bourdila",
     "nationality": "France",
     "result": "202 m",
@@ -735,7 +744,7 @@
     "event": "WORLD APNEA 2026 Pool Championships, Budapest - Hungary"
    },
    {
-    "rank": 3,
+    "rank": 4,
     "name": "Philipp Heinzelmann",
     "nationality": "Germany",
     "result": "200 m",
@@ -744,7 +753,7 @@
     "event": "WORLD APNEA 2026 Pool Championships, Budapest - Hungary"
    },
    {
-    "rank": 4,
+    "rank": 5,
     "name": "Hakyong Kim",
     "nationality": "Republic of Korea",
     "result": "200 m",
@@ -753,22 +762,13 @@
     "event": "7th WHITE BALANCE Pool Competition AIDA"
    },
    {
-    "rank": 5,
+    "rank": 6,
     "name": "Carl-Oscar Nymo",
     "nationality": "Sweden",
     "result": "191 m",
     "points": 95.5,
     "date": "2026-06-03",
     "event": "WORLD APNEA 2026 Pool Championships, Budapest - Hungary"
-   },
-   {
-    "rank": 6,
-    "name": "Ming (William Joy) Jin",
-    "nationality": "China",
-    "result": "188 m",
-    "points": 94.0,
-    "date": "2026-05-03",
-    "event": "AIDA MFPG Penang Mini Competition (May 2026 Edition)"
    },
    {
     "rank": 7,

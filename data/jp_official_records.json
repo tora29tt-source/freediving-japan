@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "source": "AIDA International Ranking (nationality=Japan, all years)",
  "records": [
   {
@@ -49,13 +49,13 @@
   {
    "discipline": "DYNB",
    "gender": "Male",
-   "name": "Shinya Oi",
-   "result": "218 m",
-   "points": "109",
-   "date": "2025-03-16",
-   "event": "AIDA JAPAN FREEDIVING POOL CHAMPIONSHIPS 2025",
-   "profile": "https://www.aidainternational.org/Athletes/Profile-9caf65ef-c007-4707-afb1-b9995d7d12ca",
-   "photo": "https://s3.eu-central-1.amazonaws.com/aida-international/avatar/170x170/943a0acf-8222-4f66-b573-0f702c93f0b6.webp"
+   "name": "Hideo Ishii",
+   "result": "219 m",
+   "points": "109.5",
+   "date": "2026-12-05",
+   "event": "AIDA Freediving Pool Games Japan 26-27 Suzuka",
+   "profile": "https://www.aidainternational.org/Athletes/Profile-90ecc7ea-4d0a-4549-9526-c81d8fa84721",
+   "photo": "https://s3.eu-central-1.amazonaws.com/aida-international/avatar/170x170/b55384c6-5817-465c-84ec-671727879c64.webp"
   },
   {
    "discipline": "DYNB",
