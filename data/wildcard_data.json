@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "year": 2026,
  "source": "ranking_top10",
  "japan": {
@@ -31,26 +31,6 @@
     "result": "240 m",
     "points": 120.0,
     "date": "2026-06-06",
-    "event": "WORLD APNEA 2026 Pool Championships, Budapest - Hungary"
-   }
-  ],
-  "DYNB|Female": [
-   {
-    "rank": 10,
-    "name": "Yasuko Ozeki",
-    "nationality": "Japan",
-    "result": "215 m",
-    "points": 107.5,
-    "date": "2026-06-02",
-    "event": "WORLD APNEA 2026 Pool Championships, Budapest - Hungary"
-   },
-   {
-    "rank": 11,
-    "name": "Yuriko Ichihara",
-    "nationality": "Japan",
-    "result": "215 m",
-    "points": 107.5,
-    "date": "2026-06-02",
     "event": "WORLD APNEA 2026 Pool Championships, Budapest - Hungary"
    }
   ],
@@ -543,6 +523,15 @@
    },
    {
     "rank": 5,
+    "name": "Adam Bryant",
+    "nationality": "Australia",
+    "result": "263 m",
+    "points": 131.5,
+    "date": "2026-12-05",
+    "event": "AIDA Have yourself a Merry Little White Card"
+   },
+   {
+    "rank": 6,
     "name": "Aleksandr Maksimov",
     "nationality": "International",
     "result": "259 m",
@@ -551,22 +540,13 @@
     "event": "WORLD APNEA 2026 Pool Championships, Budapest - Hungary"
    },
    {
-    "rank": 6,
+    "rank": 7,
     "name": "Martin Sung Jensen",
     "nationality": "Denmark",
     "result": "254 m",
     "points": 124.0,
     "date": "2026-05-09",
     "event": "Eindhoven International AIDA Pool Competition 2026"
-   },
-   {
-    "rank": 7,
-    "name": "Adam Bryant",
-    "nationality": "Australia",
-    "result": "244 m",
-    "points": 122.0,
-    "date": "2026-06-02",
-    "event": "WORLD APNEA 2026 Pool Championships, Budapest - Hungary"
    },
    {
     "rank": 8,
@@ -680,37 +660,19 @@
    },
    {
     "rank": 9,
+    "name": "Rebekah Nutter",
+    "nationality": "Australia",
+    "result": "222 m",
+    "points": 111.0,
+    "date": "2026-12-05",
+    "event": "AIDA Have yourself a Merry Little White Card"
+   },
+   {
+    "rank": 10,
     "name": "Laura Nebuloni",
     "nationality": "Italy",
     "result": "217 m",
     "points": 108.5,
-    "date": "2026-06-02",
-    "event": "WORLD APNEA 2026 Pool Championships, Budapest - Hungary"
-   },
-   {
-    "rank": 10,
-    "name": "Yasuko Ozeki",
-    "nationality": "Japan",
-    "result": "215 m",
-    "points": 107.5,
-    "date": "2026-06-02",
-    "event": "WORLD APNEA 2026 Pool Championships, Budapest - Hungary"
-   },
-   {
-    "rank": 11,
-    "name": "Yuriko Ichihara",
-    "nationality": "Japan",
-    "result": "215 m",
-    "points": 107.5,
-    "date": "2026-06-02",
-    "event": "WORLD APNEA 2026 Pool Championships, Budapest - Hungary"
-   },
-   {
-    "rank": 12,
-    "name": "Rebekah Nutter",
-    "nationality": "Australia",
-    "result": "215 m",
-    "points": 107.5,
     "date": "2026-06-02",
     "event": "WORLD APNEA 2026 Pool Championships, Budapest - Hungary"
    }
