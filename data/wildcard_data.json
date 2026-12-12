@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "year": 2026,
  "source": "ranking_top10",
  "japan": {
@@ -1129,21 +1129,21 @@
    },
    {
     "rank": 9,
+    "name": "Hakyong Kim",
+    "nationality": "Republic of Korea",
+    "result": "105 m",
+    "points": 105.0,
+    "date": "2026-12-12",
+    "event": "4th WORLD APNEA DREAM CUP DEPTH COMPETITION"
+   },
+   {
+    "rank": 10,
     "name": "Sven Narbonne",
     "nationality": "France",
     "result": "104 m",
     "points": 104.0,
     "date": "2026-10-03",
     "event": "WORLD APNEA 2026 Depth Championships-Limassol Cyprus"
-   },
-   {
-    "rank": 10,
-    "name": "Brad Stephens",
-    "nationality": "United States",
-    "result": "103 m",
-    "points": 103.0,
-    "date": "2026-11-17",
-    "event": "AIDA Blue Element November 2026 with DIVEYE WR Status"
    }
   ],
   "CWTB|Female": [
