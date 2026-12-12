@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "updatedAt": "2026-12-11T11:55:35Z",
+  "updatedAt": "2026-12-12T12:09:41Z",
   "source": "aida_playwright_scrape",
   "events": [
     {
@@ -4140,37 +4140,15 @@
       "cat": "pool"
     },
     {
-      "title": "AIDA 2026 3rd Liuqiu Cup Depth Competition",
-      "type": "Depth Competition",
-      "venue": "Vd Freediving",
-      "cityCountry": "Liuqiu, Chinese Taipei",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-06",
-      "link": "https://www.aidainternational.org/Events/EventDetails-5327",
-      "month": 12,
-      "cat": "sea"
-    },
-    {
-      "title": "AIDA Have yourself a Merry Little White Card",
+      "title": "SOMOS APNEA FEST",
       "type": "Pool Competition",
-      "venue": "Sydney Olympic Park Aquatic Center",
-      "cityCountry": "Olympic Park, Australia",
+      "venue": "Piscina Olímpica Tcnel. Eliezer Otaiza (Sedefanb)",
+      "cityCountry": "Caracas, Venezuela",
       "startDate": "2026-12-05",
       "endDate": "2026-12-06",
-      "link": "https://www.aidainternational.org/EventPage/5305",
+      "link": "https://www.aidainternational.org/Events/EventDetails-5376",
       "month": 12,
       "cat": "pool"
-    },
-    {
-      "title": "4th AIDA CND CUP",
-      "type": "Depth Competition",
-      "venue": "Never Die-Ve",
-      "cityCountry": "Cebu Maktan, Philippines",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-06",
-      "link": "https://www.aidainternational.org/Events/EventDetails-5338",
-      "month": 12,
-      "cat": "sea"
     },
     {
       "title": "AIDA Ukrainian Pool Freediving Championship 2026",
@@ -4190,18 +4168,51 @@
       "cityCountry": "Acapulco, Mexico",
       "startDate": "2026-12-05",
       "endDate": "2026-12-06",
-      "link": "https://www.aidainternational.org/Events/EventDetails-5317",
+      "link": "https://www.aidainternational.org/EventPage/5317",
       "month": 12,
       "cat": "sea"
     },
     {
-      "title": "SOMOS APNEA FEST",
-      "type": "Pool Competition",
-      "venue": "Piscina Olímpica Tcnel. Eliezer Otaiza (Sedefanb)",
-      "cityCountry": "Caracas, Venezuela",
+      "title": "4th AIDA CND CUP",
+      "type": "Depth Competition",
+      "venue": "Never Die-Ve",
+      "cityCountry": "Cebu Maktan, Philippines",
       "startDate": "2026-12-05",
       "endDate": "2026-12-06",
-      "link": "https://www.aidainternational.org/Events/EventDetails-5376",
+      "link": "https://www.aidainternational.org/Events/EventDetails-5338",
+      "month": 12,
+      "cat": "sea"
+    },
+    {
+      "title": "AIDA Have yourself a Merry Little White Card",
+      "type": "Pool Competition",
+      "venue": "Sydney Olympic Park Aquatic Center",
+      "cityCountry": "Olympic Park, Australia",
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-06",
+      "link": "https://www.aidainternational.org/EventPage/5305",
+      "month": 12,
+      "cat": "pool"
+    },
+    {
+      "title": "AIDA 2026 3rd Liuqiu Cup Depth Competition",
+      "type": "Depth Competition",
+      "venue": "Vd Freediving",
+      "cityCountry": "Liuqiu, Chinese Taipei",
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-06",
+      "link": "https://www.aidainternational.org/Events/EventDetails-5327",
+      "month": 12,
+      "cat": "sea"
+    },
+    {
+      "title": "AIDA Freediving Pool Games Japan 26-27 Suzuka",
+      "type": "Pool Competition",
+      "venue": "Mie Koutsu Group Sports No Mori Suzuka",
+      "cityCountry": "Suzuka, Japan",
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-05",
+      "link": "https://www.aidainternational.org/Events/EventDetails-5197",
       "month": 12,
       "cat": "pool"
     },
@@ -4217,24 +4228,13 @@
       "cat": "pool"
     },
     {
-      "title": "AIDA Freediving Pool Games Japan 26-27 Suzuka",
+      "title": "2026 AIDA WINTER SEASON CUP - DYN",
       "type": "Pool Competition",
-      "venue": "Mie Koutsu Group Sports No Mori Suzuka",
-      "cityCountry": "Suzuka, Japan",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-05",
-      "link": "https://www.aidainternational.org/Events/EventDetails-5197",
-      "month": 12,
-      "cat": "pool"
-    },
-    {
-      "title": "AIDA Night of Apnea - Moalboal",
-      "type": "Pool Competition",
-      "venue": "Freediving Planet",
-      "cityCountry": "Moalboal, Philippines",
+      "venue": "Seongnam Aqualine",
+      "cityCountry": "Seongnam-Si, Republic of Korea",
       "startDate": "2026-12-06",
       "endDate": "2026-12-06",
-      "link": "https://www.aidainternational.org/Events/EventDetails-5377",
+      "link": "https://www.aidainternational.org/Events/EventDetails-5375",
       "month": 12,
       "cat": "pool"
     },
@@ -4250,13 +4250,13 @@
       "cat": "pool"
     },
     {
-      "title": "2026 AIDA WINTER SEASON CUP - DYN",
+      "title": "AIDA Night of Apnea - Moalboal",
       "type": "Pool Competition",
-      "venue": "Seongnam Aqualine",
-      "cityCountry": "Seongnam-Si, Republic of Korea",
+      "venue": "Freediving Planet",
+      "cityCountry": "Moalboal, Philippines",
       "startDate": "2026-12-06",
       "endDate": "2026-12-06",
-      "link": "https://www.aidainternational.org/Events/EventDetails-5375",
+      "link": "https://www.aidainternational.org/Events/EventDetails-5377",
       "month": 12,
       "cat": "pool"
     },
@@ -4316,6 +4316,17 @@
       "cat": "sea"
     },
     {
+      "title": "2026· LOONGYUAN Pool Freediving Competition · Beijing",
+      "type": "Pool Competition",
+      "venue": "Yantong Swimming Pool",
+      "cityCountry": "Beijing, China",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-13",
+      "link": "https://www.aidainternational.org/Events/EventDetails-5366",
+      "month": 12,
+      "cat": "pool"
+    },
+    {
       "title": "AIDA Western Cape Spring Pool Comp 2026",
       "type": "Pool Competition",
       "venue": "Ant\\\\`S Pool",
@@ -4336,6 +4347,28 @@
       "link": "https://www.aidainternational.org/Events/EventDetails-5348",
       "month": 12,
       "cat": "pool"
+    },
+    {
+      "title": "AIDA MANADO FREEDIVING POOL CHALLENGE serie1",
+      "type": "Pool Competition",
+      "venue": "Manado Freediving Pool Challenge 2026",
+      "cityCountry": "Manado, North Sulawesi, Indonesia",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-13",
+      "link": "https://www.aidainternational.org/Events/EventDetails-5296",
+      "month": 12,
+      "cat": "pool"
+    },
+    {
+      "title": "AIDA UAE CWT Performance Night 2026 | Autumn Round",
+      "type": "Depth Competition",
+      "venue": "Deep Dive Dubai",
+      "cityCountry": "Dubai, United Arab Emirates",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "link": "https://www.aidainternational.org/Events/EventDetails-5325",
+      "month": 12,
+      "cat": "sea"
     },
     {
       "title": "AIDA 第一屆北區大專泳池交流賽",
@@ -4360,35 +4393,13 @@
       "cat": "pool"
     },
     {
-      "title": "AIDA UAE CWT Performance Night 2026 | Autumn Round",
-      "type": "Depth Competition",
-      "venue": "Deep Dive Dubai",
-      "cityCountry": "Dubai, United Arab Emirates",
-      "startDate": "2026-12-12",
-      "endDate": "2026-12-12",
-      "link": "https://www.aidainternational.org/Events/EventDetails-5325",
-      "month": 12,
-      "cat": "sea"
-    },
-    {
-      "title": "MISTIC Micro Static Pool Challenge",
+      "title": "2026 AIDA Freediving Series in the Guangdong-Hong Kong-Macau Greater Bay Area (Macau Stop)",
       "type": "Pool Competition",
-      "venue": "Chung Chung Christian School",
-      "cityCountry": "Surabaya, Indonesia",
+      "venue": "Pool Of Escola Luso-Chinesa Tecnico-Professional, Macau, China",
+      "cityCountry": "China, China",
       "startDate": "2026-12-13",
       "endDate": "2026-12-13",
-      "link": "https://www.aidainternational.org/EventPage/5374",
-      "month": 12,
-      "cat": "pool"
-    },
-    {
-      "title": "AIDA Malaysia Apnea Warrior Meet Challenge 6.0",
-      "type": "Pool Competition",
-      "venue": "Arena Sukan Kuala Lumpur",
-      "cityCountry": "Kuala Lumpur, Malaysia",
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "link": "https://www.aidainternational.org/Events/EventDetails-5271",
+      "link": "https://www.aidainternational.org/EventPage/5371",
       "month": 12,
       "cat": "pool"
     },
@@ -4404,35 +4415,13 @@
       "cat": "pool"
     },
     {
-      "title": "2026 AIDA Freediving Series in the Guangdong-Hong Kong-Macau Greater Bay Area (Macau Stop)",
+      "title": "MISTIC Micro Static Pool Challenge",
       "type": "Pool Competition",
-      "venue": "Pool Of Escola Luso-Chinesa Tecnico-Professional, Macau, China",
-      "cityCountry": "China, China",
+      "venue": "Chung Chung Christian School",
+      "cityCountry": "Surabaya, Indonesia",
       "startDate": "2026-12-13",
       "endDate": "2026-12-13",
-      "link": "https://www.aidainternational.org/EventPage/5371",
-      "month": 12,
-      "cat": "pool"
-    },
-    {
-      "title": "Haajin Cup December 2026 - Morning Edition",
-      "type": "Pool Competition",
-      "venue": "Naze Sports Park Indoor Heated Pool",
-      "cityCountry": "Amami, Japan",
-      "startDate": "2026-12-14",
-      "endDate": "2026-12-16",
-      "link": "https://www.aidainternational.org/Events/EventDetails-5362",
-      "month": 12,
-      "cat": "pool"
-    },
-    {
-      "title": "Haajin Cup December 2026 - Afternoon Edition",
-      "type": "Pool Competition",
-      "venue": "Naze Sports Park Indoor Heated Pool",
-      "cityCountry": "Amami, Japan",
-      "startDate": "2026-12-14",
-      "endDate": "2026-12-16",
-      "link": "https://www.aidainternational.org/Events/EventDetails-5363",
+      "link": "https://www.aidainternational.org/EventPage/5374",
       "month": 12,
       "cat": "pool"
     },
@@ -4536,17 +4525,6 @@
       "cat": "sea"
     },
     {
-      "title": "Saigon Breathless 2.0",
-      "type": "Pool Competition",
-      "venue": "Nguyen Binh Khiem Swimming Pool",
-      "cityCountry": "Ho Chi Minh City, Vietnam",
-      "startDate": "2026-12-27",
-      "endDate": "2026-12-27",
-      "link": "https://www.aidainternational.org/Events/EventDetails-5349",
-      "month": 12,
-      "cat": "pool"
-    },
-    {
       "title": "WORLD APNEA KSD Pool Championship - Event 1",
       "type": "Pool Competition",
       "venue": "라움enc수영장 (Raum Swimming Pool)",
@@ -4554,6 +4532,17 @@
       "startDate": "2026-12-27",
       "endDate": "2026-12-27",
       "link": "https://www.aidainternational.org/Events/EventDetails-5402",
+      "month": 12,
+      "cat": "pool"
+    },
+    {
+      "title": "Saigon Breathless 2.0",
+      "type": "Pool Competition",
+      "venue": "Nguyen Binh Khiem Swimming Pool",
+      "cityCountry": "Ho Chi Minh City, Vietnam",
+      "startDate": "2026-12-27",
+      "endDate": "2026-12-27",
+      "link": "https://www.aidainternational.org/Events/EventDetails-5349",
       "month": 12,
       "cat": "pool"
     }
