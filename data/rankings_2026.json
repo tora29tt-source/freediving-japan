@@ -1,6 +1,6 @@
 {
  "year": 2026,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-14",
  "records": [
   {
    "year": "2026",
@@ -1921,6 +1921,17 @@
    "discipline": "DYNB",
    "gender": "Female",
    "rank": 26,
+   "name": "Yumi Hatase",
+   "result": "80 m",
+   "points": 40.0,
+   "date": "2026-12-12",
+   "event": "AIDA MANADO FREEDIVING POOL CHALLENGE serie1"
+  },
+  {
+   "year": "2026",
+   "discipline": "DYNB",
+   "gender": "Female",
+   "rank": 27,
    "name": "Aki Gotoh",
    "result": "75 m",
    "points": 37.5,
@@ -1931,7 +1942,7 @@
    "year": "2026",
    "discipline": "DYNB",
    "gender": "Female",
-   "rank": 27,
+   "rank": 28,
    "name": "Shoko Otani",
    "result": "75 m",
    "points": 37.5,
@@ -1942,7 +1953,7 @@
    "year": "2026",
    "discipline": "DYNB",
    "gender": "Female",
-   "rank": 28,
+   "rank": 29,
    "name": "Yoshie Kunou",
    "result": "69 m",
    "points": 34.5,
@@ -1953,7 +1964,7 @@
    "year": "2026",
    "discipline": "DYNB",
    "gender": "Female",
-   "rank": 29,
+   "rank": 30,
    "name": "Miho Suzuki",
    "result": "56 m",
    "points": 28.0,
