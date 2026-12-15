@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "year": 2026,
  "source": "ranking_top10",
  "japan": {
@@ -541,6 +541,15 @@
    },
    {
     "rank": 7,
+    "name": "Karlo Grbin",
+    "nationality": "Sweden",
+    "result": "249 m",
+    "points": 124.5,
+    "date": "2026-12-15",
+    "event": "SA AIDA morning mini"
+   },
+   {
+    "rank": 8,
     "name": "Martin Sung Jensen",
     "nationality": "Denmark",
     "result": "254 m",
@@ -549,7 +558,7 @@
     "event": "Eindhoven International AIDA Pool Competition 2026"
    },
    {
-    "rank": 8,
+    "rank": 9,
     "name": "Pan Ming-Chou",
     "nationality": "Chinese Taipei",
     "result": "238 m",
@@ -558,7 +567,7 @@
     "event": "AIDA 2026 Floral Spring Cup"
    },
    {
-    "rank": 9,
+    "rank": 10,
     "name": "Philipp Heinzelmann",
     "nationality": "Germany",
     "result": "237 m",
@@ -567,7 +576,7 @@
     "event": "WORLD APNEA 2026 Pool Championships, Budapest - Hungary"
    },
    {
-    "rank": 10,
+    "rank": 11,
     "name": "Adam Jerzy Rodewald",
     "nationality": "Germany",
     "result": "237 m",
@@ -576,7 +585,7 @@
     "event": "Eindhoven International AIDA Pool Competition 2026"
    },
    {
-    "rank": 11,
+    "rank": 12,
     "name": "Kun-Ching Ho",
     "nationality": "Chinese Taipei",
     "result": "237 m",
