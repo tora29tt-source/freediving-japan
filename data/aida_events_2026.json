@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "updatedAt": "2026-12-17T03:01:16Z",
+  "updatedAt": "2026-12-18T01:57:08Z",
   "source": "aida_playwright_scrape",
   "events": [
     {
@@ -3799,6 +3799,17 @@
       "cat": "sea"
     },
     {
+      "title": "CEBU IDA OFFICIAL WEEKEND 6th",
+      "type": "Depth Competition",
+      "venue": "Double K International Academy",
+      "cityCountry": "Cebu Mactan, Philippines",
+      "startDate": "2026-11-14",
+      "endDate": "2026-11-22",
+      "link": "https://www.aidainternational.org/Events/EventDetails-5112",
+      "month": 11,
+      "cat": "sea"
+    },
+    {
       "title": "nOxyCup 2026 - Hungarian Open Indoor Freediving Championship - AIDA",
       "type": "Pool Competition",
       "venue": "Duna Arena",
@@ -3808,17 +3819,6 @@
       "link": "https://www.aidainternational.org/Events/EventDetails-5087",
       "month": 11,
       "cat": "pool"
-    },
-    {
-      "title": "CEBU IDA OFFICIAL WEEKEND 6th",
-      "type": "Depth Competition",
-      "venue": "Double K International Academy",
-      "cityCountry": "Cebu Mactan, Philippines",
-      "startDate": "2026-11-14",
-      "endDate": "2026-11-15",
-      "link": "https://www.aidainternational.org/Events/EventDetails-5112",
-      "month": 11,
-      "cat": "sea"
     },
     {
       "title": "AIDA UAE CNF Performance Night 2026 | Autumn Round",
@@ -4481,17 +4481,6 @@
       "cat": "pool"
     },
     {
-      "title": "AIDA SYNERGIC TiCoLa - CoLaCoLa 2026 Finale",
-      "type": "Pool Competition",
-      "venue": "Day 1 (Private Pool At Pulo Mas), Day 2 (Aquatic Gbk Senayan)",
-      "cityCountry": "Jakarta, Indonesia",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-20",
-      "link": "https://www.aidainternational.org/Events/EventDetails-5384",
-      "month": 12,
-      "cat": "pool"
-    },
-    {
       "title": "AIDA Malaysia Freediving Pool Games (MFPG) Penang 2026",
       "type": "Pool Competition",
       "venue": "Penang Golf Club",
@@ -4499,6 +4488,17 @@
       "startDate": "2026-12-19",
       "endDate": "2026-12-20",
       "link": "https://www.aidainternational.org/Events/EventDetails-5266",
+      "month": 12,
+      "cat": "pool"
+    },
+    {
+      "title": "AIDA SYNERGIC TiCoLa - CoLaCoLa 2026 Finale",
+      "type": "Pool Competition",
+      "venue": "Day 1 (Private Pool At Pulo Mas), Day 2 (Aquatic Gbk Senayan)",
+      "cityCountry": "Jakarta, Indonesia",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-20",
+      "link": "https://www.aidainternational.org/Events/EventDetails-5384",
       "month": 12,
       "cat": "pool"
     },
@@ -4536,17 +4536,6 @@
       "cat": "pool"
     },
     {
-      "title": "YMCA NTC AIDA Christmas Freediving Trials",
-      "type": "Pool Competition",
-      "venue": "Ymca New Territories Center",
-      "cityCountry": "Hong Kong, Hong Kong, China",
-      "startDate": "2026-12-26",
-      "endDate": "2026-12-26",
-      "link": "https://www.aidainternational.org/Events/EventDetails-5337",
-      "month": 12,
-      "cat": "pool"
-    },
-    {
       "title": "WORLD APNEA Shanghai Freediving Challenge",
       "type": "Pool Competition",
       "venue": "Souldiving Dive Center",
@@ -4580,28 +4569,6 @@
       "cat": "pool"
     },
     {
-      "title": "World Apnea Northern Static Challenge (Round 2)",
-      "type": "Pool Competition",
-      "venue": "Kompleks Bm City",
-      "cityCountry": "Bukit Mertajam, Malaysia",
-      "startDate": "2026-12-27",
-      "endDate": "2026-12-27",
-      "link": "https://www.aidainternational.org/Events/EventDetails-5429",
-      "month": 12,
-      "cat": "pool"
-    },
-    {
-      "title": "Hold Still World Apnea Mini Comp",
-      "type": "Pool Competition",
-      "venue": "The Oasis",
-      "cityCountry": "Singapore, Singapore",
-      "startDate": "2026-12-27",
-      "endDate": "2026-12-27",
-      "link": "https://www.aidainternational.org/Events/EventDetails-5431",
-      "month": 12,
-      "cat": "pool"
-    },
-    {
       "title": "World Apnea Northern Static Challenge",
       "type": "Pool Competition",
       "venue": "Kompleks Bm City",
@@ -4613,6 +4580,17 @@
       "cat": "pool"
     },
     {
+      "title": "World Apnea Northern Static Challenge (Round 2)",
+      "type": "Pool Competition",
+      "venue": "Kompleks Bm City",
+      "cityCountry": "Bukit Mertajam, Malaysia",
+      "startDate": "2026-12-27",
+      "endDate": "2026-12-27",
+      "link": "https://www.aidainternational.org/Events/EventDetails-5429",
+      "month": 12,
+      "cat": "pool"
+    },
+    {
       "title": "Saigon Breathless 2.0",
       "type": "Pool Competition",
       "venue": "Nguyen Binh Khiem Swimming Pool",
@@ -4620,6 +4598,17 @@
       "startDate": "2026-12-27",
       "endDate": "2026-12-27",
       "link": "https://www.aidainternational.org/Events/EventDetails-5349",
+      "month": 12,
+      "cat": "pool"
+    },
+    {
+      "title": "Hold Still World Apnea Mini Comp",
+      "type": "Pool Competition",
+      "venue": "The Oasis",
+      "cityCountry": "Singapore, Singapore",
+      "startDate": "2026-12-27",
+      "endDate": "2026-12-27",
+      "link": "https://www.aidainternational.org/Events/EventDetails-5431",
       "month": 12,
       "cat": "pool"
     },
