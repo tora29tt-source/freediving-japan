@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "updatedAt": "2026-12-21T01:49:40Z",
+  "updatedAt": "2026-12-22T03:42:03Z",
   "source": "aida_playwright_scrape",
   "events": [
     {
@@ -4569,17 +4569,6 @@
       "cat": "sea"
     },
     {
-      "title": "WORLD APNEA KSD Pool Championship - Event 1",
-      "type": "Pool Competition",
-      "venue": "라움enc수영장 (Raum Swimming Pool)",
-      "cityCountry": "Hwaseong-Si, Gyeonggi-Do, Republic of Korea",
-      "startDate": "2026-12-27",
-      "endDate": "2026-12-27",
-      "link": "https://www.aidainternational.org/EventPage/5402",
-      "month": 12,
-      "cat": "pool"
-    },
-    {
       "title": "Saigon Breathless 2.0",
       "type": "Pool Competition",
       "venue": "Nguyen Binh Khiem Swimming Pool",
@@ -4591,13 +4580,24 @@
       "cat": "pool"
     },
     {
-      "title": "Hold Still World Apnea Mini Comp",
+      "title": "WORLD APNEA KSD Pool Championship - Event 1",
       "type": "Pool Competition",
-      "venue": "The Oasis",
-      "cityCountry": "Singapore, Singapore",
+      "venue": "라움enc수영장 (Raum Swimming Pool)",
+      "cityCountry": "Hwaseong-Si, Gyeonggi-Do, Republic of Korea",
       "startDate": "2026-12-27",
       "endDate": "2026-12-27",
-      "link": "https://www.aidainternational.org/Events/EventDetails-5431",
+      "link": "https://www.aidainternational.org/EventPage/5402",
+      "month": 12,
+      "cat": "pool"
+    },
+    {
+      "title": "World Apnea Northern Static Challenge (Round 2)",
+      "type": "Pool Competition",
+      "venue": "Kompleks Bm City",
+      "cityCountry": "Bukit Mertajam, Malaysia",
+      "startDate": "2026-12-27",
+      "endDate": "2026-12-27",
+      "link": "https://www.aidainternational.org/Events/EventDetails-5429",
       "month": 12,
       "cat": "pool"
     },
@@ -4613,13 +4613,13 @@
       "cat": "pool"
     },
     {
-      "title": "World Apnea Northern Static Challenge (Round 2)",
+      "title": "Hold Still World Apnea Mini Comp",
       "type": "Pool Competition",
-      "venue": "Kompleks Bm City",
-      "cityCountry": "Bukit Mertajam, Malaysia",
+      "venue": "The Oasis",
+      "cityCountry": "Singapore, Singapore",
       "startDate": "2026-12-27",
       "endDate": "2026-12-27",
-      "link": "https://www.aidainternational.org/Events/EventDetails-5429",
+      "link": "https://www.aidainternational.org/Events/EventDetails-5431",
       "month": 12,
       "cat": "pool"
     },
