@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "year": 2026,
  "source": "ranking_top10",
  "japan": {
@@ -871,21 +871,21 @@
    },
    {
     "rank": 9,
-    "name": "Puput Samantha Sucipto",
-    "nationality": "Indonesia",
-    "result": "131 m",
-    "points": 85.15,
-    "date": "2026-12-06",
-    "event": "AIDA Amed Pool Bitches"
-   },
-   {
-    "rank": 10,
     "name": "Nara Martins Ishikawa",
     "nationality": "Brazil",
     "result": "170 m",
     "points": 85.0,
     "date": "2026-06-03",
     "event": "WORLD APNEA 2026 Pool Championships, Budapest - Hungary"
+   },
+   {
+    "rank": 10,
+    "name": "Diana Boesan",
+    "nationality": "Romania",
+    "result": "165 m",
+    "points": 82.5,
+    "date": "2026-11-28",
+    "event": "AIDA International Championship Moldova 2026"
    }
   ],
   "CWT|Male": [
