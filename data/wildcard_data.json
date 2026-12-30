@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "year": 2026,
  "source": "ranking_top10",
  "japan": {
@@ -725,6 +725,15 @@
    },
    {
     "rank": 5,
+    "name": "Kai-Hsiang Chan",
+    "nationality": "Chinese Taipei",
+    "result": "200 m",
+    "points": 100.0,
+    "date": "2026-12-29",
+    "event": "World Apnea TNT Game 2026"
+   },
+   {
+    "rank": 6,
     "name": "Hakyong Kim",
     "nationality": "Republic of Korea",
     "result": "200 m",
@@ -733,7 +742,7 @@
     "event": "7th WHITE BALANCE Pool Competition AIDA"
    },
    {
-    "rank": 6,
+    "rank": 7,
     "name": "Carl-Oscar Nymo",
     "nationality": "Sweden",
     "result": "191 m",
@@ -742,7 +751,7 @@
     "event": "WORLD APNEA 2026 Pool Championships, Budapest - Hungary"
    },
    {
-    "rank": 7,
+    "rank": 8,
     "name": "Kai Xiao",
     "nationality": "China",
     "result": "186 m",
@@ -751,7 +760,7 @@
     "event": "2026· LOONGYUAN Pool Freediving Competition · Beijing"
    },
    {
-    "rank": 8,
+    "rank": 9,
     "name": "Antony Judge",
     "nationality": "Australia",
     "result": "186 m",
@@ -760,7 +769,7 @@
     "event": "AIDA AFA Australian Freediving Pool National Championship 2026"
    },
    {
-    "rank": 9,
+    "rank": 10,
     "name": "Xingqiang Fu",
     "nationality": "Singapore",
     "result": "185 m",
@@ -769,7 +778,7 @@
     "event": "AIDA Malaysia Freediving Pool Games (MFPG) Johor 2026"
    },
    {
-    "rank": 10,
+    "rank": 11,
     "name": "Jarrod Briffa",
     "nationality": "Australia",
     "result": "185 m",
@@ -778,7 +787,7 @@
     "event": "Melbourne Freedivers AIDA Winter Games 2026"
    },
    {
-    "rank": 11,
+    "rank": 12,
     "name": "Ramon Paolo Robles",
     "nationality": "Philippines",
     "result": "185 m",
@@ -787,7 +796,7 @@
     "event": "AIDA Mabini Pool Series - Rising Star 3"
    },
    {
-    "rank": 12,
+    "rank": 13,
     "name": "Luxiao Huang",
     "nationality": "China",
     "result": "185 m",
