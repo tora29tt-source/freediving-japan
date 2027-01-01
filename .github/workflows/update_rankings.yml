@@ -25,9 +25,11 @@ jobs:
           python3 -m playwright install chromium --with-deps
 
       - name: 今年のランキングを更新
+        # 失敗しても既存データは残る。後の更新は続行し、実行結果は「失敗」のまま知らせる
         run: python3 scripts/fetch_all_rankings.py
 
       - name: ワイルドカードを更新（世界ランキング上位10位から組み立て）
+        if: ${{ !cancelled() }}
         # 日本記録の取得（大量リクエスト）より前に実行する（後だと403になるため）。
         # Actions の IP は WildCards ページが 403。さらにブラウザで 403 を踏むと
         # 以降のランキング取得まで 403 になるため、Actions ではランキング方式のみ使う。
@@ -38,20 +40,24 @@ jobs:
         run: python3 scripts/fetch_wildcards.py
 
       - name: 日本記録を更新
+        if: ${{ !cancelled() }}
         # 失敗しても既存データは上書きされない。他の更新は続行する
         continue-on-error: true
         run: python3 scripts/fetch_jp_records.py
 
       - name: all_rankings_data.json を再生成
+        if: ${{ !cancelled() }}
         run: python3 scripts/merge_rankings.py
 
       # 大会カレンダー(AIDA)取得は専用ワークフロー update_aida_events.yml が担当するため
       # ここでは実行しない（重複 & bot対策のためheadful+xvfbが必要なため）。
 
       - name: Commit if changed
+        if: ${{ !cancelled() }}
         run: |
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git config user.name "github-actions[bot]"
+          # 非公開リポジトリ＋Vercel無料プランでは、持ち主の名前のコミットしかサイトに反映されない
+          git config user.email "289354706+tora29tt-source@users.noreply.github.com"
+          git config user.name "tora29tt-source"
           git add data/rankings_*.json data/jp_official_records.json data/national_team.json data/all_rankings_data.json data/wildcard_data.json data/athlete_photos.json
           if git diff --staged --quiet; then
             echo "変更なし。コミットをスキップします。"

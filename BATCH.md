@@ -33,9 +33,9 @@ data/
 ```
 
 **年度をまたぐ運用（例：2026 → 2027）**
-1. `rankings_2026.json` の内容を `rankings_historical.json` にマージ
-2. GitHub Actions ワークフローの `--year` を `2027` に変更
-3. `aida_events_2026.json` → `aida_events_2027.json` を新規作成
+1. 手作業は不要（2027-01-01修正）。年ごとの `rankings_{year}.json` は全部自動で取り込まれ、前年分も消えない
+2. ワークフローの年も自動で切り替わる。1月中と、今年のデータがまだない間は、前年分も取り直す
+3. 大会ページ（`events/2026_competitions.html`）も今年の `aida_events_{year}.json` を自動で読む
 
 ---
 
@@ -49,7 +49,7 @@ AIDA公式サイトの大会カレンダーをスクレイピングして `data/
 
 ```
 GitHub Actions（毎日 JST 08:00）
-  └─ xvfb-run python3 scripts/fetch_aida_events.py --year 2026
+  └─ xvfb-run python3 scripts/fetch_aida_events.py --year（日本時間の今年）
        └─ Playwright（headless=False + xvfb 仮想ディスプレイ）
             └─ jQuery で月フィルタを操作（1〜12月）
                  └─ DOMから大会情報をパース → data/aida_events_2026.json

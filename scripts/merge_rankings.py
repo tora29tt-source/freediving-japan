@@ -2,25 +2,24 @@
 """
 merge_rankings.py
 ==================
-rankings_historical.json（〜前年・固定）と
-rankings_{year}.json（今年・毎週更新）を結合して
+rankings_historical.json（過去分・固定）と、
+data/ にあるすべての rankings_{year}.json を結合して
 all_rankings_data.json を再生成する。
+
+年が変わっても前年分（例: rankings_2026.json）が消えないよう、
+今年だけでなく、ある年のファイルを全部取り込む。
 
 Usage:
     python3 scripts/merge_rankings.py
-    python3 scripts/merge_rankings.py --year 2026   # 特定年を対象
 """
 
 import json
 import datetime
-import argparse
 from pathlib import Path
 
 DATA_DIR = Path(__file__).parent.parent / "data"
 HISTORICAL_PATH = DATA_DIR / "rankings_historical.json"
 OUT_PATH        = DATA_DIR / "all_rankings_data.json"
-
-CURRENT_YEAR = datetime.date.today().year
 
 
 def load_json(path: Path) -> dict:
@@ -29,11 +28,6 @@ def load_json(path: Path) -> dict:
 
 
 def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--year", type=int, default=CURRENT_YEAR,
-                        help="今年分として取り込む年（デフォルト: 今年）")
-    args = parser.parse_args()
-
     # --- 過去データ読み込み ---
     historical = load_json(HISTORICAL_PATH)
     hist_records = historical.get("records", [])
@@ -41,31 +35,30 @@ def main():
     hist_years   = historical.get("years", [])
     print(f"📚 historical: {len(hist_records)} records, {len(hist_overall)} overall ({len(hist_years)}年分)")
 
-    # --- 今年データ読み込み ---
-    year_path = DATA_DIR / f"rankings_{args.year}.json"
-    if not year_path.exists():
-        print(f"⚠️  {year_path.name} が見つかりません。historical のみで生成します。")
-        cur_records, cur_overall, cur_updated = [], [], None
-    else:
-        cur = load_json(year_path)
-        cur_records = cur.get("records", [])
-        cur_overall = cur.get("overall", [])
-        cur_updated = cur.get("updatedAt") or str(cur.get("year", args.year))
-        print(f"📅 {args.year}: {len(cur_records)} records, {len(cur_overall)} overall (updated: {cur_updated})")
+    # --- 年ごとのデータ読み込み ---
+    by_year = {}
+    updated = None
+    for path in sorted(DATA_DIR.glob("rankings_[0-9][0-9][0-9][0-9].json")):
+        data = load_json(path)
+        records, overall = data.get("records", []), data.get("overall", [])
+        if not records and not overall:
+            continue
+        year = str(data.get("year") or path.stem.split("_")[1])
+        by_year[year] = (records, overall)
+        updated = max(updated or "", data.get("updatedAt") or "")
+        print(f"📅 {year}: {len(records)} records, {len(overall)} overall (updated: {data.get('updatedAt')})")
 
-    # --- マージ ---
-    # historical に今年分が混入していても上書きされないよう、
-    # 今年以外の historical + 今年の cur で構成する
-    all_records = [r for r in hist_records if str(r.get("year", "")) != str(args.year)]
-    all_records += cur_records
+    # --- マージ（同じ年が historical にもあれば、年ごとのファイルを優先） ---
+    all_records = [r for r in hist_records if str(r.get("year", "")) not in by_year]
+    all_overall = [o for o in hist_overall if str(o.get("year", "")) not in by_year]
+    for year in sorted(by_year, key=int):
+        all_records += by_year[year][0]
+        all_overall += by_year[year][1]
 
-    all_overall = [o for o in hist_overall if str(o.get("year", "")) != str(args.year)]
-    all_overall += cur_overall
-
-    years_fetched = sorted(set(hist_years + [str(args.year)]), key=int)
+    years_fetched = sorted({str(y) for y in hist_years} | set(by_year), key=int)
 
     out = {
-        "updated":       cur_updated or datetime.date.today().isoformat(),
+        "updated":       updated or datetime.date.today().isoformat(),
         "years_fetched": years_fetched,
         "records":       all_records,
         "overall":       all_overall,

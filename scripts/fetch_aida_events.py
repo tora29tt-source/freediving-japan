@@ -23,7 +23,7 @@ AIDA International カレンダースクレイパー（Playwright headful + フ�
   python3 -m playwright install chromium --with-deps
 
 Usage:
-  xvfb-run --auto-servernum python3 scripts/fetch_aida_events.py --year 2026
+  xvfb-run --auto-servernum python3 scripts/fetch_aida_events.py              # 今年
   AIDA_HEADLESS=1 python3 scripts/fetch_aida_events.py   # ローカル
 """
 

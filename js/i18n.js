@@ -526,7 +526,7 @@ const I18N_DICT = {
 
     /* --- events / rankings --- */
     events_title:         'Competition <em>Info</em>',
-    events_sub:           '2026 official competition calendar (source: AIDA International)',
+    events_sub:           'Official competition calendar (source: AIDA International)',
     events_sub_note:      '* Auto-fetched from AIDA daily. Not real-time data.',
     tag_worldcup:         'World Championship',
     tag_jp_team:          'Japan Team',
@@ -956,7 +956,7 @@ const I18N_DICT = {
 
     /* --- events / rankings --- */
     events_title:         '대회 <em>정보</em>',
-    events_sub:           '2026년도 공식 대회 일람 (출처: AIDA International)',
+    events_sub:           '공식 대회 일람 (출처: AIDA International)',
     events_sub_note:      '※ AIDA에서 매일 자동 수집. 실시간 데이터가 아닙니다.',
     tag_worldcup:         '세계선수권',
     tag_jp_team:          '일본 대표',
@@ -1386,7 +1386,7 @@ const I18N_DICT = {
 
     /* --- events / rankings --- */
     events_title:         '比赛<em>信息</em>',
-    events_sub:           '2026年度官方比赛一览（来源：AIDA International）',
+    events_sub:           '官方比赛一览（来源：AIDA International）',
     events_sub_note:      '※ 每日从AIDA自动获取，非实时数据。',
     tag_worldcup:         '世锦赛',
     tag_jp_team:          '日本代表',

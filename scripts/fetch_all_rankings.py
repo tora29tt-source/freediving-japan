@@ -6,7 +6,8 @@ AIDA Japan Rankings Fetcher
 過去データは rankings_historical.json に固定済みのため再取得不要。
 
 Usage:
-    # 今年（2026）を更新（週次バッチ用）
+    # 今年を更新（日次バッチ用）
+    # 年明け（1月、または今年のデータがまだない間）は前年も取り直す
     python3 scripts/fetch_all_rankings.py
 
     # 特定年を取得
@@ -180,6 +181,26 @@ def save_year_json(year: str, records: list, overall: list):
     print(f"  💾 保存: {out_path.name}  (records={len(records)}, overall={len(overall)})")
 
 
+def default_years() -> list[str]:
+    """引数なしのときの対象年。
+    年末の大会結果は年明けに載ることがあるため、1月中と、今年のファイルが
+    まだない間は、前年も取り直す。"""
+    years = [str(CURRENT_YEAR)]
+    has_current = (DATA_DIR / f"rankings_{CURRENT_YEAR}.json").exists()
+    if datetime.date.today().month == 1 or not has_current:
+        years.insert(0, str(CURRENT_YEAR - 1))
+    return years
+
+
+def has_saved_data(year: str) -> bool:
+    path = DATA_DIR / f"rankings_{year}.json"
+    if not path.exists():
+        return False
+    with open(path, encoding="utf-8") as f:
+        saved = json.load(f)
+    return bool(saved.get("records") or saved.get("overall"))
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--year",  type=str, help="取得する年（デフォルト: 今年）")
@@ -194,21 +215,30 @@ def main():
         years = args.years
         print(f"📅 指定年取得: {years}")
     else:
-        years = [args.year or str(CURRENT_YEAR)]
-        print(f"🔄 単年取得モード: {years[0]}")
+        years = [args.year] if args.year else default_years()
+        print(f"🔄 通常更新モード: {', '.join(years)}")
 
     session = requests.Session()
     session.get(f"{BASE}/Ranking/", headers=HEADERS, timeout=30)
 
     total_errors = []
+    failed_years = []
     for year in years:
         print(f"\n=== {year} ===")
         records, overall, errors = scrape_year(session, year)
         total_errors.extend(errors)
-        if records or overall:
+        if errors and has_saved_data(year):
+            # 一部だけ取れた状態で上書きすると、既存の記録が消えてしまう
+            print(f"  ⚠️ {year}年は取得エラーがあるため、既存データを残します")
+            failed_years.append(year)
+        elif records or overall:
             save_year_json(year, records, overall)
+        elif errors or has_saved_data(year):
+            # 以前あったデータが0件になった＝取得の失敗とみなす
+            failed_years.append(year)
         else:
-            print(f"  （{year}年のデータなし）")
+            # 年明けで、まだ大会結果がないだけ（失敗ではない）
+            print(f"  （{year}年のデータはまだありません）")
 
     print(f"\n✅ 完了")
     if total_errors:
@@ -216,8 +246,8 @@ def main():
         for e in total_errors:
             print(f"   • {e}")
 
-    if not records and not overall:
-        print("❌ データが取れませんでした", file=sys.stderr)
+    if failed_years:
+        print(f"❌ データが取れませんでした: {', '.join(failed_years)}", file=sys.stderr)
         sys.exit(1)
 
 

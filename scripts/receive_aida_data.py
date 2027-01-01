@@ -11,7 +11,8 @@ from datetime import datetime
 from pathlib import Path
 
 PORT = 8765
-OUT = Path(__file__).parent.parent / "data" / "aida_events_2026.json"
+YEAR = datetime.now().year
+OUT = Path(__file__).parent.parent / "data" / f"aida_events_{YEAR}.json"
 
 HTML = (
     "<!DOCTYPE html><html><head><meta charset=\"utf-8\">"
@@ -72,7 +73,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
 
             events.sort(key=lambda e: e.get("startDate", ""))
             output = {
-                "year": 2026,
+                "year": YEAR,
                 "updatedAt": datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"),
                 "source": "aida_chrome_scrape",
                 "events": events,

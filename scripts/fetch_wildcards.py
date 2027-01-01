@@ -2,7 +2,7 @@
 """
 AIDA Wild Cards fetcher（Playwright版）
 --------------------------------------
-AIDA の Ranking/WildCards ページから、今年の種目×性別ごとの
+AIDA の Ranking/WildCards ページから、対象年の種目×性別ごとの
 ワイルドカード上位10名を取得し、日本人選手を抽出して
 data/wildcard_data.json に書き出す。
 
@@ -33,7 +33,19 @@ except ImportError:
 
 BASE     = "https://www.aidainternational.org"
 WC_URL   = f"{BASE}/Ranking/WildCards"
-YEAR     = str(datetime.date.today().year)
+
+
+def target_year(today=None) -> int:
+    """ワイルドカードの対象年。
+    世界選手権のワイルドカードは「前年」の世界ランキング上位10位に出る
+    （例: 2025年大会は2024年のランキング）。世界選手権が終わる10月までは前年、
+    11月からは翌年の大会に向けて今年のランキングを使う。
+    年明けすぐに、まだ数人しかいない今年のランキングで上書きするのも防ぐ。"""
+    today = today or datetime.date.today()
+    return today.year if today.month >= 11 else today.year - 1
+
+
+YEAR     = str(target_year())
 OUT_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "wildcard_data.json")
 
 # (label, form value) — fetch_jp_records.py と同じ ID
@@ -130,7 +142,7 @@ def open_wc_page(page):
 
 # ---------------------------------------------------------------------------
 # フォールバック：WildCards ページが 403 のとき（GitHub Actions の IP は弾かれる）
-# 世界ランキング（/Ranking/index.php・国籍指定なし・今年）の上位10位＋10位と同記録を
+# 世界ランキング（/Ranking/index.php・国籍指定なし・対象年）の上位10位＋10位と同記録を
 # ワイルドカードとして組み立てる。WildCards ページと同じ定義・同じ列構成。
 # ---------------------------------------------------------------------------
 RANK_POST = f"{BASE}/Ranking/index.php"
