@@ -1,0 +1,10 @@
+# サイトに出さないファイル
+/learn/COURSES.md
+/docs/lab/
+/learn/video/
+/learn/教材制作/
+/mimi-nuki-shokyu/
+.env
+node_modules/
+test-results/
+__pycache__/
